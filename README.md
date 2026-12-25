@@ -1,0 +1,1 @@
+Parses newline-delimited JSON OpenAPI and MIDI bridge events, normalizes timestamps to UTC ISO strings, and emits tab-separated rows to stdout.
