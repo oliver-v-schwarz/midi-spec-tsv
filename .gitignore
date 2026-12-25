@@ -1,0 +1,7 @@
+# local ignores - oliver-v-schwarz
+node_modules/
+dist/
+*.swp
+.cache/
+*.bak
+.idea/
